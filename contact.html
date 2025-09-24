@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>GAMEX - Cadastro</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <nav class="container">
+    <div class="logo"><img src="./imagens/logo.png" alt="logo"><div><strong>GAMEX</strong><div style="font-size:12px;opacity:0.7">Loja de Hardware & Games</div></div></div>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="produtos.html">Produtos</a></li>
+      <li><a href="gallery.html">Galeria</a></li>
+      <li><a href="contact.html">Cadastro</a></li>
+      <li><a href="about.html">Sobre</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+
+<section class="card">
+  <h2>Formulário de Cadastro & Pedido</h2>
+  <form>
+    <fieldset><legend>Dados Pessoais</legend>
+      <label>Nome completo<input type="text" name="nome"></label>
+      <label>Email<input type="email" name="email"></label>
+      <label>Senha<input type="password" name="senha"></label>
+      <label>CPF<input type="text" name="cpf"></label>
+      <label>Data de nascimento<input type="date" name="nasc"></label>
+    </fieldset>
+    <fieldset><legend>Endereço</legend>
+      <label>CEP<input type="text" name="cep"></label>
+      <label>Rua<input type="text" name="rua"></label>
+      <label>Número<input type="text" name="numero"></label>
+      <label>Bairro<input type="text" name="bairro"></label>
+      <label>Cidade<input type="text" name="cidade"></label>
+      <label>Estado<select name="estado"><option>DF</option><option>SP</option><option>RJ</option></select></label>
+    </fieldset>
+    <fieldset><legend>Preferências</legend>
+      <label>Gênero favorito<select name="genero"><option>FPS</option><option>RPG</option><option>MOBA</option></select></label>
+      <label>Plataforma preferida<input type="radio" name="plataforma" value="pc">PC <input type="radio" name="plataforma" value="console">Console</label>
+      <label>Receber promoções<input type="checkbox" name="promo"></label>
+      <label>Comprar agora<select name="comprar"><option>Cartão</option><option>Boleto</option><option>Pix</option></select></label>
+    </fieldset>
+    <fieldset><legend>Dados técnicos (exemplos)</legend>
+      <label>CPU desejada<input type="text" name="cpu"></label>
+      <label>GPU desejada<input type="text" name="gpu"></label>
+      <label>Memória RAM (GB)<input type="number" name="ram"></label>
+      <label>Armazenamento<input type="text" name="disc"></label>
+      <label>Observações<textarea name="obs"></textarea></label>
+    </fieldset>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+</main>
+<footer>
+  <div class="container footer-row">
+    <div>
+      <strong>GAMEX</strong>
+      <div style="opacity:0.8">© 2025 GAMEX - Todos os direitos reservados</div>
+    </div>
+    <div class="socials">
+      <a class="icon" href="https://www.facebook.com" target="_blank" aria-label="facebook">F</a>
+      <a class="icon" href="https://www.instagram.com" target="_blank" aria-label="instagram">I</a>
+      <a class="icon" href="https://www.youtube.com" target="_blank" aria-label="youtube">Y</a>
+      <a class="icon" href="mailto:contato@gamex.com.br" aria-label="email">@</a>
+    </div>
+  </div>
+  <div class="container" style="margin-top:12px; display:flex; gap:12px; justify-content:space-between; flex-wrap:wrap;">
+    <div>Contatos: contato@gamex.com.br • (61) 9 9999-9999</div>
+    <div>Redes: Facebook / Instagram / YouTube / Twitch</div>
+  </div>
+</footer>
+</body></html>
