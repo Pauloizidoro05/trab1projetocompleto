@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&family=Montserrat:wght@400;600&family=Oswald:wght@300;400&family=Space+Grotesk&display=swap');
 :root{
   --brand1:#0d1226;
@@ -10,17 +9,78 @@
   --max-w:1100px;
 }
 *{box-sizing:border-box}
-body{font-family: 'Roboto', sans-serif; margin:0; color:#eee; background:var(--brand1); line-height:1.5;}
+body{
+  font-family: 'Roboto', sans-serif; 
+  margin:0; 
+  color:var(--white); /* 📢 AGORA É BRANCO PURO */ 
+  background:var(--brand1); 
+  line-height:1.5;
+}
 .container{max-width:var(--max-w); margin:0 auto; padding:20px;}
-header{background:var(--brand1); padding:12px 0; border-bottom:1px solid rgba(255,255,255,0.06);}
-nav.container{display:flex; align-items:center; gap:16px; justify-content:space-between;}
-.logo{display:flex; align-items:center; gap:12px;}
-.logo img{width:48px; height:48px; border-radius:8px; object-fit:cover;}
-nav ul{display:flex; gap:14px; list-style:none; margin:0; padding:0;}
-nav a{color:var(--white); text-decoration:none; padding:8px 10px; border-radius:6px; font-weight:600;}
-nav a:hover{background:rgba(255,255,255,0.06); color:var(--accent)}
+
+/* 📢 NAVBAR: Usa a cor principal do site */
+.navbar {
+    background-color: var(--brand1) !important; /* Força a cor principal do site */
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.navbar-brand .logo{display:flex; align-items:center; gap:12px;}
+.navbar-brand .logo img{width:48px; height:48px; border-radius:8px; object-fit:cover;}
+
+/* 📢 TEXTO: Força cor branca para textos que o Bootstrap deixava cinza */
+.text-white, .text-light, .text-muted, .form-label, .accordion-button, .accordion-body, .card p, .card h2, .card-text {
+    color: var(--white) !important;
+}
+
+/* Ajusta o texto cinza claro no subtítulo do logo para branco */
+.navbar-brand .logo div div { 
+    color: var(--white) !important; 
+    opacity: 1 !important;
+}
+
+/* Mantém o cinza claro do footer, se for o desejado */
+.footer-row div div, .blockquote-footer {
+    color: rgba(255, 255, 255, 0.8) !important; 
+}
 
 
+/* Ajuste para o Carousel/Banner */
+.banner{height:400px; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; background-size:cover; background-position:center;}
+.banner h1{font-family:'Press Start 2P', cursive; font-size:28px; margin:0; text-shadow:0 6px 22px rgba(0,0,0,0.6);}
+
+
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:18px;}
+.card{background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:14px; border-radius:12px; box-shadow:0 6px 22px rgba(0,0,0,0.6);}
+.card img{width:100%; border-radius:8px; display:block;}
+
+
+footer{background:#05050a; padding:18px 0; margin-top:26px; border-top:1px solid rgba(255,255,255,0.04);}
+.footer-row{display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap;}
+.socials{display:flex; gap:12px;}
+/* Estilização para Ícones Font Awesome no Footer */
+.icon{width:36px; height:36px; display:inline-flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.03); border-radius:8px; text-decoration: none; color: white;}
+.icon:hover{background:var(--accent)}
+
+
+/* Estilos de Formulário */
+form{padding:0;}
+fieldset{border:1px solid rgba(255,255,255,0.06); padding:12px; margin-bottom:10px;}
+legend{border-bottom:none; margin-bottom:0;}
+/* Ajusta as cores de fundo e borda dos inputs para que fiquem visíveis no tema escuro */
+.form-control, .form-select{
+  border:1px solid rgba(255,255,255,0.06) !important; 
+  background:transparent !important; 
+  color:inherit !important;
+}
+
+
+.gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px;}
+.gallery figure{margin:0; background:rgba(255,255,255,0.02); padding:8px; border-radius:8px;}
+figure img{width:100%; border-radius:6px; display:block;}
+
+
+@media (max-width:720px){
+  .banner{height:300px}
+}
 .banner{height:320px; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; background-size:cover; background-position:center;}
 .banner h1{font-family:'Press Start 2P', cursive; font-size:28px; margin:0; text-shadow:0 6px 22px rgba(0,0,0,0.6);}
 
