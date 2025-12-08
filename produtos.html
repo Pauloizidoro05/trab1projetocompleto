@@ -5,22 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>GAMEX - Produtos</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
 <header>
-  <nav class="container">
-    <div class="logo"><img src="./imagens/logo.png" alt="logo"><div><strong>GAMEX</strong><div style="font-size:12px;opacity:0.7">Loja de Hardware & Games</div></div></div>
-    <ul>
-      <li><a href="index.html">Início</a></li>
-      <li><a href="produtos.html">Produtos</a></li>
-      <li><a href="gallery.html">Galeria</a></li>
-      <li><a href="contact.html">Cadastro</a></li>
-      <li><a href="about.html">Sobre</a></li>
-    </ul>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="logo"><img src="./imagens/logo.png" alt="logo"><div><strong>GAMEX</strong><div style="font-size:12px;opacity:0.7">Loja de Hardware & Games</div></div></div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="produtos.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Cadastro</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="equipe.html">Equipe</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
 </header>
-<main class="container">
+<main class="container my-5">
 
 <section class="card">
   <h2>Produtos em destaque</h2>
@@ -29,12 +42,41 @@
   <p>Gabinete Redragon Deflect Preto Mid Tower Vidro CA-609B</p>
   <img src="./imagens/prod2.png" alt="prod2">
   <p>Teclado mecânico com switches red.</p>
-  <img src="./imagens/monitor.jpg" alt="prod3">
+  
+  <div class="accordion my-4" id="accordionProducts">
+    <div class="accordion-item bg-dark text-white">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHardware" aria-expanded="true" aria-controls="collapseHardware">
+          Detalhes sobre Hardware
+        </button>
+      </h2>
+      <div id="collapseHardware" class="accordion-collapse collapse" data-bs-parent="#accordionProducts">
+        <div class="accordion-body">
+          <p><strong>Placas de Vídeo:</strong> RTX 4000, RX 7000 e modelos de entrada.</p>
+          <p><strong>Processadores:</strong> Intel Core i5/i7/i9 e AMD Ryzen 5/7/9, com foco em performance para jogos.</p>
+          <p><strong>Memória RAM:</strong> Módulos DDR5 de alta velocidade e baixa latência.</p>
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item bg-dark text-white">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePeripherals" aria-expanded="false" aria-controls="collapsePeripherals">
+          Detalhes sobre Periféricos
+        </button>
+      </h2>
+      <div id="collapsePeripherals" class="accordion-collapse collapse" data-bs-parent="#accordionProducts">
+        <div class="accordion-body">
+          <p><strong>Monitores:</strong> Opções de 144Hz a 360Hz, com tecnologia OLED e painéis IPS.</p>
+          <p><strong>Acessórios:</strong> Mousepads estendidos, headsets 7.1 e cadeiras ergonômicas.</p>
+        </div>
+      </div>
+    </div>
+  </div> <img src="./imagens/monitor.jpg" alt="prod3">
   <p>Monitor gamer ROG Swift OLED de 26,5 polegadas</p>
   <img src="./imagens/mouse.webp" alt="prod4">
   <p>MOUSE GAMER REDRAGON COBRA M711 RGB</p>
 </section>
-<section class="card">
+<section class="card mt-4">
   <h2>Vídeo de review</h2>
   <p>Assista ao unboxing do PC.</p>
   <p>Detalhes técnicos e teste de stress.</p>
@@ -52,10 +94,10 @@
       <div style="opacity:0.8">© 2025 GAMEX - Todos os direitos reservados</div>
     </div>
     <div class="socials">
-      <a class="icon" href="https://www.facebook.com" target="_blank" aria-label="facebook">F</a>
-      <a class="icon" href="https://www.instagram.com" target="_blank" aria-label="instagram">I</a>
-      <a class="icon" href="https://www.youtube.com" target="_blank" aria-label="youtube">Y</a>
-      <a class="icon" href="mailto:contato@gamex.com.br" aria-label="email">@</a>
+      <a class="icon" href="https://www.facebook.com" target="_blank" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+      <a class="icon" href="https://www.instagram.com" target="_blank" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+      <a class="icon" href="https://www.youtube.com" target="_blank" aria-label="youtube"><i class="fab fa-youtube"></i></a>
+      <a class="icon" href="mailto:contato@gamex.com.br" aria-label="email"><i class="fas fa-at"></i></a>
     </div>
   </div>
   <div class="container" style="margin-top:12px; display:flex; gap:12px; justify-content:space-between; flex-wrap:wrap;">
@@ -63,4 +105,7 @@
     <div>Redes: Facebook / Instagram / YouTube / Twitch</div>
   </div>
 </footer>
-</body></html>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
